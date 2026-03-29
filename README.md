@@ -1,26 +1,27 @@
+# 📋 Clipboard Manager (Java Swing)
 
----
+A desktop application that tracks and manages your clipboard history in real-time.
 
-# 💪 Real Talk
+## 🚀 Features
 
-This is now:
+- Automatically captures copied text
+- Stores last 10 clipboard entries
+- Displays timestamp for each entry
+- Click any item to copy it again
+- Search clipboard history instantly
+- Save history locally (persistent)
+- Clear history option
 
-👉 Not a “project” anymore  
-👉 It’s a **real productivity tool**
+## 🖥 How It Works
 
----
+1. Copy any text (Ctrl + C)
+2. The app automatically stores it
+3. View history in the app
+4. Click any entry to copy it again
+5. Use search to filter items
 
-# 🚀 If You Want Next Level
+## ▶️ Run the Project
 
-We can make this:
-
-- Run in **system tray (background app)** 🔥  
-- Add **global shortcut paste menu**  
-- Make it look like **real software UI**
-
----
-
-Say:
-👉 **“make it pro level”**
-
-and we’ll push this into **insane portfolio project** 🚀
+```bash
+javac ClipboardManager.java
+java ClipboardManager
